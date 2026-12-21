@@ -1,0 +1,32 @@
+<svg height="100%" width="100%" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern patternUnits="userSpaceOnUse" height="10" width="20" id="brickPattern">
+      <rect fill="#C62828" height="10" width="20"></rect>
+      <path stroke-width="1.5" stroke="#8E0000" d="M 0,5 L 20,5 M 10,0 L 10,5 M 0,5 L 0,10 M 20,5 L 20,10"></path>
+      <rect opacity="0.6" fill="#E53935" height="1.5" width="10" y="0" x="0"></rect>
+      <rect opacity="0.6" fill="#E53935" height="1.5" width="10" y="5" x="10"></rect>
+    </pattern>
+
+    <clipPath id="circleClip">
+      <circle r="82" cy="100" cx="100"></circle>
+    </clipPath>
+    
+    <filter height="120%" width="120%" y="-10%" x="-10%" id="M-shadow">
+      <feDropShadow flood-opacity="0.4" flood-color="#000000" stdDeviation="2" dy="3" dx="0"></feDropShadow>
+    </filter>
+  </defs>
+
+  <circle fill="#2C3E50" r="92" cy="100" cx="100"></circle>
+  <circle fill="#1A252F" r="86" cy="100" cx="100"></circle>
+
+  <rect clip-path="url(#circleClip)" fill="#64B5F6" height="200" width="200" y="0" x="0"></rect>
+
+  <path clip-path="url(#circleClip)" opacity="0.9" fill="#FFFFFF" d="M 140,70 A 15,15 0 0,1 170,70 A 12,12 0 0,1 185,80 L 125,80 A 10,10 0 0,1 140,70 Z"></path>
+  <path clip-path="url(#circleClip)" opacity="0.8" fill="#FFFFFF" d="M 40,55 A 20,20 0 0,1 80,55 A 15,15 0 0,1 100,65 L 25,65 A 12,12 0 0,1 40,55 Z"></path>
+
+  <path clip-path="url(#circleClip)" fill="#81C784" d="M -10,120 Q 50,90 110,130 T 210,110 L 210,200 L -10,200 Z"></path>
+  
+  <path clip-path="url(#circleClip)" fill="#4CAF50" d="M -10,150 Q 80,120 140,160 T 210,140 L 210,200 L -10,200 Z"></path>
+
+  <path transform="translate(0, -10)" filter="url(#M-shadow)" stroke-linejoin="round" stroke-width="2.5" stroke="#1A0000" fill="url(#brickPattern)" d="M 48,155 L 48,65 L 75,65 L 100,108 L 125,65 L 152,65 L 152,155 L 127,155 L 127,100 L 100,140 L 73,100 L 73,155 Z"></path>
+</svg>

@@ -1,0 +1,20 @@
+{
+  "name": "m-centers-site",
+  "private": true,
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "check": "npm run build && npm test"
+  },
+  "dependencies": {
+    "@fontsource-variable/outfit": "5.3.1",
+    "@fontsource/press-start-2p": "5.3.1",
+    "esbuild": "0.25.12",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "@napi-rs/canvas": "1.2.1",
+    "jszip": "3.10.1"
+  }
+}

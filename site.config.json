@@ -1,0 +1,13 @@
+{
+  "baseUrl": "https://mcenters.net/",
+  "customDomain": true,
+  "searchConsoleVerification": "",
+  "google": {
+    "ga4": "",
+    "tagManager": "",
+    "adsId": "",
+    "downloadConversionLabel": "",
+    "adsenseClient": "",
+    "adsenseSlot": ""
+  }
+}
